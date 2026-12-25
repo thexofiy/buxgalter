@@ -1,0 +1,56 @@
+name: Yangiliklarni yangilash va saytni chiqarish
+
+on:
+  schedule:
+    - cron: "17 */3 * * *"   # har 3 soatda
+  workflow_dispatch:          # qo'lda ishga tushirish tugmasi
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: sayt
+  cancel-in-progress: false
+
+jobs:
+  sayt:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.chiqar.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Yangiliklarni olish
+        id: olish
+        continue-on-error: true
+        shell: pwsh
+        run: ./yangilash.ps1
+
+      - name: Yangi ma'lumotni saqlash
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/yangiliklar.json data/yangiliklar.js
+          git diff --cached --quiet || (git commit -m "Yangiliklar yangilandi" && git push)
+
+      - name: Sayt fayllarini yig'ish
+        run: |
+          mkdir _site
+          cp -r index.html style.css app.js data _site/
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+      - id: chiqar
+        uses: actions/deploy-pages@v4
+
+      # Manbadan olishda xato bo'lsa, GitHub sizga xat yuboradi
+      - name: Xatoni bildirish
+        if: steps.olish.outcome == 'failure'
+        run: exit 1
