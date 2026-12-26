@@ -1,5 +1,5 @@
 window.MALUMOT = {
-  "tekshirilgan": "2026-12-26T10:00:46Z",
+  "tekshirilgan": "2026-12-26T17:41:37Z",
   "kurslar": [
     {
       "kod": "USD",
