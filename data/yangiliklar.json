@@ -1,5 +1,5 @@
 {
-  "tekshirilgan": "2026-12-28T11:36:43Z",
+  "tekshirilgan": "2026-12-28T22:33:23Z",
   "kurslar": [
     {
       "kod": "USD",
@@ -21,6 +21,15 @@
     }
   ],
   "yangiliklar": [
+    {
+      "sarlavha": "Oʻzbekiston Respublikasi moliyaviy hisobotning milliy standarti (20-sonli MHMS) “Zaxiralar”ni tasdiqlash haqida",
+      "havola": "https://lex.uz/uz/docs/8696000",
+      "sana": "2026-12-26",
+      "kuchga": "01.01.2027",
+      "organ": "Oʻzbekiston Respublikasi iqtisodiyot va moliya vazirining buyrugʻi",
+      "bolim": "Buxgalteriya",
+      "manba": "lex.uz"
+    },
     {
       "sarlavha": "Oʻzbekiston Respublikasi moliyaviy hisobotning milliy standarti (60-sonli MHMS) “Chet el valyutasidagi operatsiyalar va valyuta kurslari oʻzgarishining taʼsiri”ni tasdiqlash haqida",
       "havola": "https://lex.uz/uz/docs/8690458",
