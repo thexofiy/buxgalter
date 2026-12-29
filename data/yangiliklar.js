@@ -1,5 +1,5 @@
 window.MALUMOT = {
-  "tekshirilgan": "2026-12-28T22:33:23Z",
+  "tekshirilgan": "2026-12-29T07:13:27Z",
   "kurslar": [
     {
       "kod": "USD",
@@ -21,6 +21,24 @@ window.MALUMOT = {
     }
   ],
   "yangiliklar": [
+    {
+      "sarlavha": "Sanoat kooperatsiyasini rivojlantirish davlat maqsadli jamgʻarmasi, uning mablagʻlari hisobidan tadbirkorlik subyektlarining loyihalarini tijorat banklari orqali moliyalashtirish va tadbirkorlarga subsidiyalar ajratish, shuningdek, yangi raqobatbardosh mahsulotlarni oʻzlashtirishda ishtirok etgan xodimlarni moddiy ragʻbatlantirish tartiblari toʻgʻrisidagi nizomlarni tasdiqlash haqida",
+      "havola": "https://lex.uz/uz/docs/-8696933",
+      "sana": "2026-12-28",
+      "kuchga": "29.12.2026",
+      "organ": "Oʻzbekiston Respublikasi Vazirlar Mahkamasining qarori №703. Qabul qilingan sana 28.12.2026. Kuchga kirish sanasi 29.12.2026",
+      "bolim": "Tadbirkorlik",
+      "manba": "lex.uz"
+    },
+    {
+      "sarlavha": "Harbiy xizmatchilarning (xodimlarning) va ular oila aʼzolarining davlat pensiya taʼminoti toʻgʻrisida",
+      "havola": "https://lex.uz/uz/docs/-8696864",
+      "sana": "2026-12-28",
+      "kuchga": "01.01.2027",
+      "organ": "Oʻzbekiston Respublikasining Qonuni №O‘RQ-1212. Qabul qilingan sana 28.12.2026. Kuchga kirish sanasi 01.01.2027",
+      "bolim": "Ish haqi va pensiya",
+      "manba": "lex.uz"
+    },
     {
       "sarlavha": "Oʻzbekiston Respublikasi moliyaviy hisobotning milliy standarti (20-sonli MHMS) “Zaxiralar”ni tasdiqlash haqida",
       "havola": "https://lex.uz/uz/docs/8696000",
