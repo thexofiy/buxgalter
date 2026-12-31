@@ -1,5 +1,5 @@
 {
-  "tekshirilgan": "2026-12-31T06:24:15Z",
+  "tekshirilgan": "2026-12-31T17:14:03Z",
   "kurslar": [
     {
       "kod": "USD",
@@ -21,6 +21,33 @@
     }
   ],
   "yangiliklar": [
+    {
+      "sarlavha": "2027-yil uchun Oʻzbekiston Respublikasining Davlat budjeti toʻgʻrisida",
+      "havola": "https://lex.uz/uz/docs/-8707820",
+      "sana": "2026-12-29",
+      "kuchga": "01.01.2027",
+      "organ": "Oʻzbekiston Respublikasining Qonuni №O‘RQ-1215. Qabul qilingan sana 29.12.2026. Kuchga kirish sanasi 01.01.2027",
+      "bolim": "Budjet",
+      "manba": "lex.uz"
+    },
+    {
+      "sarlavha": "“2026-yil uchun Oʻzbekiston Respublikasining Davlat budjeti toʻgʻrisida”gi Oʻzbekiston Respublikasi Qonuniga oʻzgartirishlar kiritish haqida",
+      "havola": "https://lex.uz/uz/docs/-8707809",
+      "sana": "2026-12-29",
+      "kuchga": "30.12.2026",
+      "organ": "Oʻzbekiston Respublikasining Qonuni №O‘RQ-1214. Qabul qilingan sana 29.12.2026. Kuchga kirish sanasi 30.12.2026",
+      "bolim": "Budjet",
+      "manba": "lex.uz"
+    },
+    {
+      "sarlavha": "Soliq va budjet siyosatining 2027-yilga moʻljallangan asosiy yoʻnalishlari qabul qilinganligi munosabati bilan Oʻzbekiston Respublikasining ayrim qonun hujjatlariga oʻzgartirish va qoʻshimchalar kiritish toʻgʻrisida",
+      "havola": "https://lex.uz/uz/docs/-8707780",
+      "sana": "2026-12-29",
+      "kuchga": "30.12.2026",
+      "organ": "Oʻzbekiston Respublikasining Qonuni №O‘RQ-1216. Qabul qilingan sana 29.12.2026. Kuchga kirish sanasi 30.12.2026",
+      "bolim": "Soliq",
+      "manba": "lex.uz"
+    },
     {
       "sarlavha": "Sanoat kooperatsiyasini rivojlantirish davlat maqsadli jamgʻarmasi, uning mablagʻlari hisobidan tadbirkorlik subyektlarining loyihalarini tijorat banklari orqali moliyalashtirish va tadbirkorlarga subsidiyalar ajratish, shuningdek, yangi raqobatbardosh mahsulotlarni oʻzlashtirishda ishtirok etgan xodimlarni moddiy ragʻbatlantirish tartiblari toʻgʻrisidagi nizomlarni tasdiqlash haqida",
       "havola": "https://lex.uz/uz/docs/-8696933",
